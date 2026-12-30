@@ -1,0 +1,45 @@
+# ExPorta
+
+> ExPorta, üreticilerin ve ihracatçı firmaların ihtiyaçlarına göre yapılandırılan; alıcı araştırması, çok dilli ilk temas, müşteri takibi, proforma/teklif hazırlığı, cari/alacak takibi, tasnifli belge seti ve L/C kontrolünü tek düzen altında toplayan yapay zekâ destekli ihracat sistemi ve hizmet modelidir.
+
+## Temel İlkeler ve Aktif Saha Kullanımı
+- Biri 4, biri 2 kişilik dış ticaret ekibi bulunan farklı sektörlerdeki firmalarda aktif olarak kullanılmakta ve test edilmektedir.
+- Hazır bir paket yazılım değil, firmaya özel kurulan sistem ve aylık hizmet modelidir.
+- Her aşamada insan onayı esastır: otomatik gönderimler kullanıcı onayı olmadan yapılmaz.
+- Günlük aday tarama, adres doğrulama, spam korumalı kademeli gönderim ve düzenli yanıt izleme prensibiyle çalışır.
+- Satış garantisi verilmez; amaç doğru alıcıyı bulmak, düzenli takip etmek ve operasyonel hataları azaltmaktır.
+- Geçmiş satış kaydı olmayan firmalar da yeni pazar ve alıcı araştırmasıyla başlayabilir.
+- Firma verileri ayrı tutulur; mevcut muhasebe programlarının yanında çalışır.
+
+## 4 Aşamalı 10 Temel İşlev
+1. **Hazırlık**
+   - 01 Firmanızı öğrenir: Tek kaynak Firma Dosyası (DOCX)
+   - 02 Ülke şartlarını araştırır: Ülke İthalat Şartları Raporu (PDF)
+   - 03 İş kültürüne uyum sağlar: Hedef Ülke İş Kültürü Notu (DOCX)
+2. **Alıcı ve İlk Temas**
+   - 04 Pazarı ve alıcıyı bulur: A/B/C sınıflı ve elenenleri içeren Aday Alıcı Listesi (XLSX)
+   - 05 Alıcının dilinde yazar: Çift dilli (Türkçe + hedef dil) İlk Temas ve Cevap Taslağı
+   - 06 Alıcıyı takip eder: Canlı Müşteri Takip Çizelgesi ve geciken görüşme uyarıları (XLSX)
+3. **Teklif ve Sipariş**
+   - 07 Fiyat ve teklif hazırlar: FOB/CIF/EXW/DDP maliyet karşılaştırması, gerçekleşmiş satış ortalamasını açık tekliflerden ayıran fiyat analizi ve Proforma Fatura (PDF)
+   - 08 Sipariş, cari ve alacak takibi: Sipariş revizyonu, müşteri cari hesabı, avans, vade ve açık alacak takibi (XLSX)
+4. **Sevkiyat ve Yönetim**
+   - 09 Belge seti ve L/C kontrolü: Müşteri klasörlerini otomatik tasnif eder; gümrük, banka, nakliyeci, müşteri ve muhasebe için ayrı klasörler, VGM/dara/ağırlık çapraz kontrolü, revizyon arşivi ve akreditifli (L/C) kontrol listesi hazırlar (PDF)
+   - 10 Her ay rapor verir: Tek sayfa yönetici özeti (PDF)
+
+## Ücretlendirme Yapısı
+- Altyapı olarak 10 işlevin tamamı kurulabilir ve sistemde ülke sınırı yoktur; aylık hizmette kurulu sistemin güncel kalması, yeni pazar uyarlamaları, iyileştirmeler ve ekip desteği yazılı teklifle belirlenir.
+- Aylık sürece bağlanmadan önce tek hedef ülke için pilot alıcı araştırması veya tek seferlik geçmiş satış analiziyle başlanabilir.
+- Çalışma başında karşılıklı gizlilik sözleşmesi (NDA) imzalanır.
+- Sistem firmanın kendi hesapları ve çalışma düzeni içinde kurulur; teknik gereksinimler, kapsam ve tüm koşullar görüşme sonrası yazılı teklifte netleştirilir.
+
+## Kurucu
+- **Selim Çağıran** — 15 yılı aşkın dış ticaret deneyiminde 80’e yakın ülkeye ihracat yürütmüş ve 20’den fazla ülkeyi sahada ziyaret etmiş ExPorta kurucusu. Mobilya, güneş enerjisi, elektrikli ev aletleri, inşaat malzemeleri ve makine ithalat-ihracatında; ayrıca Cezayir, Fas, Senegal ve Burkina Faso başta olmak üzere çok uluslu firmaların büyük ölçekli proje, ihale, uluslararası sözleşme ve müşteri ilişkileri süreçlerinde görev aldı. Türkçe, Fransızca ve İngilizce çalışır.
+
+## Örnek Veri Notu
+- Sitedeki örnek dosyalar ve satış analizi temsili/anonimleştirilmiş çalışmalardır (isim, ülke, ürün ve tutarlar firma gizliliği için değiştirilmiştir).
+
+## İletişim
+- Web: https://exporta.tr/
+- E-posta: info@exporta.tr
+- WhatsApp: +90 535 897 97 61

@@ -1,0 +1,6 @@
+{
+  "name": "ExPorta",
+  "description": "Ürününüze uygun ithalatçı ve distribütörleri araştırıyor, ilk mesajı alıcının dilinde hazırlıyor, cevapları takip ediyoruz. Siz onaylamadan mesaj gönderilmez.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
